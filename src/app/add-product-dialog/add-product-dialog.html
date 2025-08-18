@@ -1,0 +1,91 @@
+
+<div class="p-5">
+  <div class="mb-6">
+    <h2 class="text-xl font-semibold">Add Product</h2>
+    <p class="text-gray-400">Fill in the details below to add a new item</p>
+  </div>
+
+  <div class="space-y-4 mt-5">
+    <div class="flex flex-col">
+      <label class="text-sm font-medium mb-1">Product Name</label>
+      <input
+        type="text"
+        [(ngModel)]="product.name"
+        class="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+    </div>
+
+    <div class="flex justify-between">
+      <div class="flex flex-col">
+        <label class="text-sm font-medium mb-1">SKU</label>
+        <input
+          type="text"
+          [(ngModel)]="product.price"
+          class="border w-60 border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+      </div>
+      <div class="flex flex-col">
+        <label class="text-sm font-medium mb-1">Category</label>
+        <input
+          type="text"
+          [(ngModel)]="product.price"
+          class="border w-60 border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+      </div>
+    </div>
+    <div class="flex flex-col">
+      <label class="text-sm font-medium mb-1">Description</label>
+      <!-- <textarea
+        
+        [(ngModel)]="product.price"
+        class="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        
+      /> -->
+      <textarea
+        [(ngModel)]="product.price"
+        class="border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      ></textarea>
+    </div>
+    <div class="flex justify-between">
+      <div class="flex flex-col">
+        <label class="text-sm font-medium mb-1">Price</label>
+        <input
+          type="text"
+          [(ngModel)]="product.price"
+          class="border w-40 border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+      </div>
+      <div class="flex flex-col">
+        <label class="text-sm font-medium mb-1">Stock Qunatity</label>
+        <input
+          type="text"
+          [(ngModel)]="product.price"
+          class="border w-40 border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+      </div>
+      <div class="flex flex-col">
+        <label class="text-sm font-medium mb-1">Minimum Stock</label>
+        <input
+          type="text"
+          [(ngModel)]="product.price"
+          class="border w-40 border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
+      </div>
+    </div>
+  </div>
+
+  <div class="flex justify-end space-x-2 mt-6">
+    <button
+      class="px-4 py-2 rounded-lg border border-gray-300 hover:bg-gray-100"
+      (click)="close()"
+    >
+      Cancel
+    </button>
+    <button
+      class="px-4 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700"
+      (click)="save()"
+    >
+      Save
+    </button>
+  </div>
+</div>
